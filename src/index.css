@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* Synthwave theme custom variables */
+:root {
+  --color-primary: #ff41a4;
+  --color-secondary: #00f0ff;
+  --color-background: #11002b;
+  --color-surface: #2b0068;
+  --color-grid: #4b3f72;
+  --color-text: #fff;
+}
+
+/* Custom styles for the Synthwave theme */
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: "Press Start 2P", system-ui, sans-serif;
+}
+
+.synthwave-grid {
+  background-image: linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: center center;
+  background-attachment: fixed;
+}
+
+.neon-text {
+  text-shadow: 0 0 5px var(--color-primary), 0 0 10px var(--color-primary),
+    0 0 15px var(--color-primary);
+}
+
+.neon-text-secondary {
+  text-shadow: 0 0 5px var(--color-secondary), 0 0 10px var(--color-secondary),
+    0 0 15px var(--color-secondary);
+}
+
+.neon-border {
+  box-shadow: 0 0 5px var(--color-primary), 0 0 10px var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+.neon-border-secondary {
+  box-shadow: 0 0 5px var(--color-secondary), 0 0 10px var(--color-secondary);
+  border: 1px solid var(--color-secondary);
+}
+
+/* Pixel art rendering */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+/* Custom animation for loading spinner */
+@keyframes retro-spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.retro-spin {
+  animation: retro-spin 2s infinite;
+}
+
+/* Custom Pokeball animation */
+@keyframes pokeball-shake {
+  0% {
+    transform: rotate(-10deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(-5deg);
+  }
+  75% {
+    transform: rotate(5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.pokeball-shake {
+  animation: pokeball-shake 1s ease-in-out;
+}
